@@ -29,8 +29,8 @@ def mock_llm_invoke(self, messages, **kwargs):
     # Print a snippet of the context to verify details
     print("    [DEBUG] Context Snippet (First 500 chars):")
     print(f"    {system_prompt[:500]}...")
-    if "Weekly Average Metrics" in system_prompt:
-        print("    [DEBUG] Weekly metrics found in prompt.")
+    if "Daily Average Metrics" in system_prompt:
+        print("    [DEBUG] Daily metrics found in prompt.")
     if "Water Level:" in system_prompt:
         print("    [DEBUG] Current Water Level found in prompt.")
         
